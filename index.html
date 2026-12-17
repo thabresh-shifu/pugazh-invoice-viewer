@@ -20,6 +20,11 @@
 -->
 <html lang="en">
 <head>
+<script>
+  // Bills printed earlier carry this GitHub link in their QR code. Send every
+  // scan to the shop's own domain, keeping the ?order=... part.
+  location.replace('https://bill.pugazhagency.zlinetechnologies.com/' + location.search + location.hash);
+</script>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Invoice</title>
